@@ -1,0 +1,12 @@
+This is a Tower Defense style game, similiar genre games include BloonsTD and Plants vs Zombies
+
+In a tower defense(TD) enemies spawn in waves, each wave creating more and more enemies
+These enemies follow a path until they reach the end in which case they damage the player(you)
+your aim is to place turrets(teachers in this case) on the various plots on the map, these turrets then shoot the enemies 
+before they can reach the end and damage you. Each turret has special abilities and characteristics and they all cost various
+amounts. You get money by defeating enemies of course but will also recieve a base amount to start. Continue until you loose
+all your life
+
+
+
+(or y'know if u get bored)
